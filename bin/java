@@ -27,7 +27,7 @@ JVM_COMMON_BUILDPACK_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && cd .. && pwd)
 
 # Some users use this buildpack outside of the Heroku platform where STACK might
 # not be set. It should always default to the latest stack.
-STACK="${STACK:-"heroku-24"}"
+STACK="${STACK:-"heroku-26"}"
 
 source "${JVM_COMMON_BUILDPACK_DIR}/lib/util.sh"
 source "${JVM_COMMON_BUILDPACK_DIR}/lib/output.sh"
