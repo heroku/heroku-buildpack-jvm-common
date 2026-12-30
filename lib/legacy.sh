@@ -6,7 +6,7 @@ source "${JVM_COMMON_BUILDPACK_DIR}/lib/output.sh"
 
 # This buildpack did undergo significant changes in 2025. Some internal functions were removed that might be used
 # by other buildpacks that use this buildpack as a library. To make their experience less painful, we output an error
-# message about this change and exit the shell if one of those functions are being used.
+# message about this change and exit the shell if one of those functions is being used.
 legacy::install_removed_function_handler() {
 	local removed_function_name
 	for removed_function_name in "${@}"; do

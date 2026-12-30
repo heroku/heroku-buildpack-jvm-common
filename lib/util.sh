@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 
-# Exports configuration variables of a buildpacks ENV_DIR to environment variables.
+# Exports configuration variables of a buildpack's ENV_DIR to environment variables.
 #
-# Only configuration variables which names pass the positive pattern and don't match the negative pattern
+# Only configuration variables whose names pass the positive pattern and don't match the negative pattern
 # will be exported.
 #
 # Usage:

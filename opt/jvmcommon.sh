@@ -14,7 +14,7 @@ done
 jvm_options() {
 	local flags=(
 		# Default to UTF-8 encoding when no charset is specified for methods in the Java standard library.
-		# This makes programs more predictable and has been a default on Heroku for a many years. For OpenJDK >= 18,
+		# This makes programs more predictable and has been a default on Heroku for many years. For OpenJDK >= 18,
 		# setting this is technically no longer necessary as it is the default.
 		# See JEP-400 for details: https://openjdk.org/jeps/400
 		"-Dfile.encoding=UTF-8"

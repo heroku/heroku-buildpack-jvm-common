@@ -2,7 +2,7 @@
 
 JVM_COMMON_DIR="${JVM_COMMON_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && cd .. && pwd)}"
 
-# Query the OpenJDK inventory, returning an JSON object describing the release.
+# Query the OpenJDK inventory, returning a JSON object describing the release.
 #
 # Exits with a non-zero exit code if no matching OpenJDK release could be found.
 #

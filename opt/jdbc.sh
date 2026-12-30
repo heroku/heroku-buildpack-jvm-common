@@ -7,7 +7,7 @@ set_jdbc_url() {
 	local pattern="^([a-zA-Z][a-zA-Z0-9\+\.\-]*)://(.*?@)?([^/:]+)(:[0-9]+)?([^#\?]+)?(\?[^#]+)?(#.+)?$"
 
 	if [[ ! $database_url =~ $pattern ]]; then
-		# We dont consider a non matching string an error and silently exit
+		# We don't consider a non matching string an error and silently exit
 		return 0
 	else
 		# NOTE: These variables also contain delimiters for easier re-concatenation later.
@@ -87,7 +87,7 @@ set_jdbc_url() {
 		done
 
 		# Previous versions of this script only set the environment variables when a username and password was present.
-		# We keep this logic to ensure backwards compatability.
+		# We keep this logic to ensure backwards compatibility.
 		if [[ -n $username && -n $password ]]; then
 			eval "export ${environment_variables_prefix}_URL=\"${modified_schema}://${original_host}${original_port}${original_path}${modified_query}${original_fragment}\""
 			eval "export ${environment_variables_prefix}_USERNAME=\"${username}\""

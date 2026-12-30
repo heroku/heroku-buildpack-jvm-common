@@ -5,6 +5,7 @@
 ### Changed
 
 * Default to the `heroku-26` stack when `STACK` is unset, such as when using `install_openjdk` outside of Heroku. ([#488](https://github.com/heroku/heroku-buildpack-jvm-common/pull/488))
+* Fix a typo in the error message shown for unsupported Java versions.
 
 ## [v189] - 2026-11-18
 
