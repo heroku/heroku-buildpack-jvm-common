@@ -46,7 +46,7 @@ metrics::setup() {
 }
 
 # Sets a metric value as raw JSON data.
-# The value parameter must be valid JSON value (number, boolean, string, etc.).
+# The value parameter must be a valid JSON value (number, boolean, string, etc.).
 #
 # NOTE: Strings must be wrapped in double quotes (use `metrics::set_string` for convenience).
 #

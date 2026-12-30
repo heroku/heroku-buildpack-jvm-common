@@ -218,7 +218,7 @@ RSpec.describe 'Java installation' do
           remote:  !     Error: Unsupported Java version: .NET
           remote:  !
           remote:  !     Please check your system.properties file to ensure the java.runtime.version
-          remote:  !     is among the list of supported version on the Dev Center:
+          remote:  !     is among the list of supported versions on the Dev Center:
           remote:  !     https://devcenter.heroku.com/articles/java-support#supported-java-versions
           remote:  !
           remote:  !     To select a version based on the major version, specify only the major
